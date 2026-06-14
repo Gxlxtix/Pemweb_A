@@ -1,0 +1,203 @@
+/* Galatia Siregar / 202432064 */
+.welcome{
+
+    background:#d1fae5;
+
+    color:#047857;
+
+    padding:10px 15px;
+
+    border-radius:5px;
+
+    margin-bottom:12px;
+
+    font-size:12px;
+}
+
+.calculator-card{
+
+    background:white;
+
+    border-radius:8px;
+
+    overflow:hidden;
+
+    box-shadow:0 2px 4px rgba(0,0,0,0.05);
+}
+
+.header{
+
+    background:#08152e;
+
+    color:white;
+
+    padding:15px;
+}
+
+.header h3{
+    margin-bottom:5px;
+}
+
+.header p{
+
+    font-size:12px;
+
+    color:#d8dfec;
+}
+
+.bobot{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    border-bottom:1px solid #ddd;
+}
+
+.bobot div{
+
+    text-align:center;
+
+    padding:10px;
+
+    border-right:1px solid #ddd;
+}
+
+.bobot div:last-child{
+    border-right:none;
+}
+
+.bobot span{
+
+    font-size:11px;
+
+    color:#888;
+}
+
+.bobot h3{
+
+    color:#109c95;
+
+    margin-top:3px;
+}
+
+.calculator-card label{
+
+    display:block;
+
+    margin:15px 15px 5px;
+
+    font-size:13px;
+
+    color:#444;
+}
+
+.calculator-card input{
+
+    width:calc(100% - 30px);
+
+    margin:0 15px;
+
+    padding:10px;
+
+    border:none;
+
+    background:#eef2f5;
+
+    border-radius:5px;
+
+    transition:.3s;
+}
+
+.calculator-card input:focus{
+
+    outline:none;
+
+    box-shadow:0 0 5px #109c95;
+}
+
+button{
+
+    width:calc(100% - 30px);
+
+    margin:15px;
+
+    padding:10px;
+
+    background:#109c95;
+
+    color:white;
+
+    border:none;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+button:hover{
+
+    background:#0c807a;
+}
+
+#error{
+
+    margin:0 15px 15px;
+
+    color:red;
+
+    font-size:13px;
+}
+
+#hasil{
+
+    display:none;
+
+    margin:15px;
+
+    text-align:center;
+}
+
+#nilaiAkhir{
+
+    margin-bottom:10px;
+
+    color:#08152e;
+}
+
+.grade-A{
+    background:#22c55e;
+    color:white;
+    padding:10px;
+    border-radius:5px;
+}
+
+.grade-B{
+    background:#84cc16;
+    color:white;
+    padding:10px;
+    border-radius:5px;
+}
+
+.grade-C{
+    background:#eab308;
+    color:white;
+    padding:10px;
+    border-radius:5px;
+}
+
+.grade-D{
+    background:#f97316;
+    color:white;
+    padding:10px;
+    border-radius:5px;
+}
+
+.grade-E{
+    background:#ef4444;
+    color:white;
+    padding:10px;
+    border-radius:5px;
+}
